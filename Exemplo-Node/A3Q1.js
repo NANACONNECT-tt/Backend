@@ -10,7 +10,7 @@ for(let i = 0; i<qtade; i++){
 }
 console.log('Total de Animais cadastrados: ', animais.length)
 console.log('Lista de Animais: ', animais)
-let opcao = Number(prompt("Deseja remover um animal: 1-Remover primeiro animal, 2-Remover Ultimo animal,3-Buscar "))
+let opcao = Number(prompt("Deseja remover um animal: 1-Remover primeiro animal, 2-Remover Ultimo animal, 3-Buscar: "))
 switch (opcao) {
     case 1:
         animais.shift()
